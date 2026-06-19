@@ -1,0 +1,23 @@
+{
+  "name": "chrome-gemini-webmcp-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive frontend prototype — Chrome title-bar Gemini + WebMCP tool flows for Zoho Books & CRM",
+  "scripts": {
+    "dev": "serve . -l 3000",
+    "start": "serve . -l 3000",
+    "preview": "serve . -l 4173"
+  },
+  "keywords": [
+    "chrome",
+    "gemini",
+    "webmcp",
+    "prototype",
+    "vercel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
