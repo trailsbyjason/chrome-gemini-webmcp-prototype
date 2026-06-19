@@ -4,9 +4,10 @@
   "private": true,
   "description": "Interactive frontend prototype — Chrome title-bar Gemini + WebMCP tool flows for Zoho Books & CRM",
   "scripts": {
+    "build": "node scripts/build.js",
     "dev": "serve . -l 3000",
-    "start": "serve . -l 3000",
-    "preview": "serve . -l 4173"
+    "start": "serve dist -l 3000",
+    "preview": "serve dist -l 4173"
   },
   "keywords": [
     "chrome",
