@@ -6,8 +6,7 @@ Interactive frontend prototype demonstrating **Gemini in the Chrome title bar** 
 
 | Route | Description |
 |-------|-------------|
-| `/` | Landing — links to both prototype pages |
-| `/page1` | Browser chrome only (Gemini icon in title bar) |
+| `/` | Home — browser chrome (Gemini icon in title bar) |
 | `/page2` | Gemini side panel + WebMCP flows (tabs, product screens) |
 
 ## Sample WebMCP flows (Page 2)
@@ -62,8 +61,8 @@ https://github.com/trailsbyjason/chrome-gemini-webmcp-prototype
 ## Project structure
 
 ```
-├── index.html          # Landing page
-├── page1.html          # Browser chrome prototype
+├── index.html          # Home — browser chrome prototype
+├── page1.html          # Redirects to /
 ├── page2.html          # Gemini + WebMCP flows
 ├── css/styles.css      # All styles
 ├── js/
